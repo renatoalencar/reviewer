@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>reviewer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <span class="brand">reviewer</span>
+    <span class="target" id="target"></span>
+    <span class="spacer"></span>
+    <div class="progress" title="Files marked reviewed">
+      <span id="progress-text"></span>
+      <div class="bar"><div id="progress-bar"></div></div>
+    </div>
+    <label class="toggle"><input type="checkbox" id="hide-resolved"> hide resolved</label>
+    <button id="btn-refresh" title="Re-read the diff from git (r)">Refresh</button>
+    <button id="btn-export" title="Download notes and answers as Markdown">Export</button>
+  </header>
+  <aside id="sidebar"></aside>
+  <main id="main"></main>
+  <div class="toast" id="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
